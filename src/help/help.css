@@ -1,0 +1,22 @@
+/* The help window (help.html). Colors and controls come from src/styles.css. */
+body{padding:14px 16px 0;gap:12px}
+.find{display:flex;align-items:center;gap:10px}
+#find{flex:1;min-width:0;font:inherit;font-size:15px;padding:8px 12px;border:1px solid var(--fieldLine);border-radius:6px;background:var(--field);color:var(--ink)}
+#find:focus{outline:1px solid var(--accent);border-color:var(--accent)}
+#count{color:var(--muted);font-size:13px;white-space:nowrap}
+#count:empty{display:none}
+main{gap:18px}
+nav{flex:0 0 184px;overflow:auto;padding-bottom:14px}
+nav button{display:flex;justify-content:space-between;gap:8px;width:100%;padding:5px 9px;text-align:left;white-space:normal;color:#c9ced6}
+nav button.has{color:var(--ink);font-weight:600}
+nav button.on{background:var(--hover);color:var(--ink)}
+nav i{font-style:normal;font-weight:600;color:#fbbf24}
+#topics{flex:1;min-width:0;overflow:auto;padding:0 8px 6px 0;outline:none}
+.topic{margin-bottom:8px;padding:9px 13px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.topic .head{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.topic h2{margin:0;font-size:14px;font-weight:700}
+.topic .head span{color:var(--muted);font-size:12.5px;text-align:right}
+.topic p{margin:4px 0 0;font-size:13px;line-height:1.45;color:#c9ced6}
+.topic p b{color:var(--ink)}
+mark{margin:0 -1px;padding:0 1px;border-radius:2px;background:#fbbf24;color:#111}
+@media (max-width:620px){ main{gap:10px} nav{flex-basis:128px} }

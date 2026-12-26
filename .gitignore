@@ -1,0 +1,20 @@
+node_modules/
+dist/
+release/
+test-results/
+
+# Other people's CAD files, plans with their shapes in them, and pictures of either may not be shared, so they can't get in here by accident.
+*.[sS][tT][pP]
+*.[sS][tT][eE][pP]
+*.[sS][tT][pP][zZ]
+*.[fF][pP][lL][aA][nN]
+*.[pP][dD][fF]
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+!build/icon.png
+
+# These show a van that doesn't exist (scripts/make-example.mjs).
+!docs/3d.png
+!docs/plan.png
+!docs/wiring.png
+!examples/Camper-van.fplan

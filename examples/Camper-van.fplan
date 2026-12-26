@@ -1,0 +1,1343 @@
+{
+  "format": "floorplan-sketcher",
+  "v": 1,
+  "settings": {
+    "grid": 6,
+    "gridUnit": "in",
+    "snap": true,
+    "showGrid": true,
+    "angle": "90",
+    "thick": 6,
+    "fmt": "ftin",
+    "prec": 0.5,
+    "showDims": true,
+    "wallAlign": "inside",
+    "fillColor": "#3b82f6",
+    "fillMode": "area",
+    "textSize": 14,
+    "textColor": "auto",
+    "wallHeight": 96,
+    "seeThrough": false,
+    "load": {
+      "hide": true
+    }
+  },
+  "walls": [],
+  "dims": [],
+  "labels": [],
+  "fills": [],
+  "openings": [],
+  "boxes": [
+    {
+      "id": "fridge",
+      "x": 92,
+      "y": 52.75,
+      "w": 24,
+      "d": 24,
+      "z0": 0,
+      "z1": 34,
+      "label": "Fridge",
+      "color": "#3b82f6",
+      "watts": 60,
+      "lbs": 75
+    },
+    {
+      "id": "sink",
+      "x": 116,
+      "y": 54.75,
+      "w": 28,
+      "d": 22,
+      "z0": 0,
+      "z1": 36,
+      "label": "Sink",
+      "color": "#f97316",
+      "lbs": 85
+    },
+    {
+      "id": "drawers",
+      "x": 144,
+      "y": 54.75,
+      "w": 26,
+      "d": 22,
+      "z0": 0,
+      "z1": 36,
+      "label": "Drawers",
+      "color": "#a16207",
+      "lbs": 110
+    },
+    {
+      "id": "uppers",
+      "x": 92,
+      "y": 64.75,
+      "w": 78,
+      "d": 12,
+      "z0": 50,
+      "z1": 72,
+      "label": "Upper cabinet",
+      "color": "#a16207",
+      "lbs": 70,
+      "hideDims": true
+    },
+    {
+      "id": "shower",
+      "x": 136,
+      "y": 3.75,
+      "w": 32,
+      "d": 32,
+      "z0": 0,
+      "z1": 72,
+      "label": "Shower",
+      "color": "#14b8a6",
+      "lbs": 120
+    },
+    {
+      "id": "bed",
+      "x": 175,
+      "y": 4.25,
+      "w": 60,
+      "d": 72,
+      "z0": 28,
+      "z1": 36,
+      "label": "Bed",
+      "color": "#a855f7",
+      "lbs": 140
+    },
+    {
+      "id": "fresh",
+      "x": 178,
+      "y": 16.25,
+      "w": 34,
+      "d": 16,
+      "z0": 0,
+      "z1": 15,
+      "label": "Fresh water tank",
+      "color": "#14b8a6",
+      "lbs": 24,
+      "hideDims": true
+    },
+    {
+      "id": "heater",
+      "x": 178,
+      "y": 52.25,
+      "w": 20,
+      "d": 14,
+      "z0": 0,
+      "z1": 14,
+      "label": "Water heater",
+      "color": "#f97316",
+      "watts": 40,
+      "lbs": 32,
+      "hideDims": true
+    },
+    {
+      "id": "gray",
+      "x": 116,
+      "y": 28.25,
+      "w": 36,
+      "d": 24,
+      "z0": -15,
+      "z1": -4,
+      "label": "Gray water tank",
+      "color": "#14b8a6",
+      "lbs": 26,
+      "hideDims": true
+    },
+    {
+      "id": "battery",
+      "x": 214,
+      "y": 62.25,
+      "w": 20,
+      "d": 12,
+      "z0": 0,
+      "z1": 10,
+      "label": "Battery",
+      "color": "#22c55e",
+      "lbs": 104,
+      "hideDims": true
+    },
+    {
+      "id": "inverter",
+      "x": 214,
+      "y": 46.25,
+      "w": 20,
+      "d": 12,
+      "z0": 0,
+      "z1": 6,
+      "label": "Inverter",
+      "color": "#eab308",
+      "watts": 1500,
+      "lbs": 42,
+      "hideDims": true
+    },
+    {
+      "id": "charger",
+      "x": 214,
+      "y": 32.25,
+      "w": 14,
+      "d": 8,
+      "z0": 0,
+      "z1": 5,
+      "label": "Solar charger",
+      "color": "#eab308",
+      "watts": 400,
+      "lbs": 8,
+      "hideDims": true
+    },
+    {
+      "id": "solar",
+      "x": 86,
+      "y": 18.25,
+      "w": 68,
+      "d": 44,
+      "z0": 79,
+      "z1": 80.5,
+      "label": "Solar panel",
+      "color": "#eab308",
+      "watts": 400,
+      "lbs": 52,
+      "hideDims": true
+    },
+    {
+      "id": "fan",
+      "x": 223,
+      "y": 33.25,
+      "w": 14,
+      "d": 14,
+      "z0": 77,
+      "z1": 84,
+      "label": "Roof fan",
+      "color": "#ec4899",
+      "watts": 40,
+      "lbs": 11,
+      "hideDims": true
+    }
+  ],
+  "underlay": {
+    "v": 1,
+    "dx": -2,
+    "dy": 40.25,
+    "dz": -28,
+    "cut": 48,
+    "extra": [],
+    "fy": null,
+    "lx": null,
+    "hidden": false,
+    "sources": [
+      {
+        "id": "imy50fdse2",
+        "geo": "gimy50fdse1",
+        "name": "Made-up van.stp",
+        "size": 658967,
+        "date": 1798325257051.343,
+        "opts": {
+          "min": 0,
+          "defeature": 0.5,
+          "deflection": 0.1
+        },
+        "parts": 80,
+        "groups": [
+          {
+            "name": "BODY",
+            "n": 30
+          },
+          {
+            "name": "CAB",
+            "n": 32
+          },
+          {
+            "name": "FRAME",
+            "n": 18
+          }
+        ],
+        "clear": [
+          {
+            "n": "SIDE_WINDOW_LH",
+            "i": [
+              38
+            ]
+          },
+          {
+            "n": "SIDE_WINDOW_RH",
+            "i": [
+              48
+            ]
+          },
+          {
+            "n": "WINDSHIELD",
+            "i": [
+              54
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sides": {
+    "front": "left",
+    "back": "right",
+    "left": "front",
+    "right": "back"
+  },
+  "wires": [
+    {
+      "id": "w1",
+      "n": 1,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 214,
+          "y": 70.25,
+          "z": 8
+        },
+        {
+          "x": 172.5,
+          "y": 70.25,
+          "z": 8
+        },
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 8
+        },
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 44
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "battery",
+        "o": {
+          "x": 0,
+          "y": 8,
+          "z": 8
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "fuses"
+      }
+    },
+    {
+      "id": "w2",
+      "n": 2,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 44
+        },
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 39
+        },
+        {
+          "x": 104,
+          "y": 76.75,
+          "z": 39
+        },
+        {
+          "x": 104,
+          "y": 76.75,
+          "z": 34
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "fuses"
+      },
+      "b": {
+        "t": "box",
+        "id": "fridge",
+        "o": {
+          "x": 12,
+          "y": 24,
+          "z": 34
+        }
+      }
+    },
+    {
+      "id": "w3",
+      "n": 3,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 44
+        },
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 74.5
+        },
+        {
+          "x": 172.5,
+          "y": 40.25,
+          "z": 74.5
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "fuses"
+      },
+      "b": {
+        "t": "dev",
+        "id": "light2"
+      }
+    },
+    {
+      "id": "w4",
+      "n": 4,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 172.5,
+          "y": 40.25,
+          "z": 74.5
+        },
+        {
+          "x": 118,
+          "y": 40.25,
+          "z": 74.5
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "light2"
+      },
+      "b": {
+        "t": "dev",
+        "id": "light1"
+      }
+    },
+    {
+      "id": "w5",
+      "n": 5,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 172.5,
+          "y": 40.25,
+          "z": 74.5
+        },
+        {
+          "x": 208,
+          "y": 40.25,
+          "z": 74.5
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "light2"
+      },
+      "b": {
+        "t": "dev",
+        "id": "light3"
+      }
+    },
+    {
+      "id": "w6",
+      "n": 6,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 44
+        },
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 71
+        },
+        {
+          "x": 230,
+          "y": 76.75,
+          "z": 71
+        },
+        {
+          "x": 230,
+          "y": 40.25,
+          "z": 71
+        },
+        {
+          "x": 230,
+          "y": 40.25,
+          "z": 77
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "fuses"
+      },
+      "b": {
+        "t": "box",
+        "id": "fan",
+        "o": {
+          "x": 7,
+          "y": 7,
+          "z": 0
+        }
+      }
+    },
+    {
+      "id": "w7",
+      "n": 7,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 44
+        },
+        {
+          "x": 172.5,
+          "y": 76.75,
+          "z": 0.5
+        },
+        {
+          "x": 172.5,
+          "y": 26.25,
+          "z": 0.5
+        },
+        {
+          "x": 173,
+          "y": 26.25,
+          "z": 0.5
+        },
+        {
+          "x": 173,
+          "y": 26.25,
+          "z": 2
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "fuses"
+      },
+      "b": {
+        "t": "dev",
+        "id": "pump"
+      }
+    },
+    {
+      "id": "w8",
+      "n": 8,
+      "sys": "pv",
+      "pts": [
+        {
+          "x": 154,
+          "y": 28.25,
+          "z": 79.5
+        },
+        {
+          "x": 173,
+          "y": 28.25,
+          "z": 79.5
+        },
+        {
+          "x": 173,
+          "y": 3.75,
+          "z": 79.5
+        },
+        {
+          "x": 173,
+          "y": 3.75,
+          "z": 9
+        },
+        {
+          "x": 220,
+          "y": 3.75,
+          "z": 9
+        },
+        {
+          "x": 220,
+          "y": 36.25,
+          "z": 9
+        },
+        {
+          "x": 220,
+          "y": 36.25,
+          "z": 5
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "solar",
+        "o": {
+          "x": 68,
+          "y": 10,
+          "z": 0.5
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "charger",
+        "o": {
+          "x": 6,
+          "y": 4,
+          "z": 5
+        }
+      }
+    },
+    {
+      "id": "w9",
+      "n": 9,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 224,
+          "y": 38.25,
+          "z": 5
+        },
+        {
+          "x": 224,
+          "y": 38.25,
+          "z": 9
+        },
+        {
+          "x": 224,
+          "y": 62.25,
+          "z": 9
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "charger",
+        "o": {
+          "x": 10,
+          "y": 6,
+          "z": 5
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "battery",
+        "o": {
+          "x": 10,
+          "y": 0,
+          "z": 9
+        }
+      }
+    },
+    {
+      "id": "w10",
+      "n": 10,
+      "sys": "12",
+      "pts": [
+        {
+          "x": 228,
+          "y": 62.25,
+          "z": 4
+        },
+        {
+          "x": 228,
+          "y": 58.25,
+          "z": 4
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "battery",
+        "o": {
+          "x": 14,
+          "y": 0,
+          "z": 4
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "inverter",
+        "o": {
+          "x": 14,
+          "y": 12,
+          "z": 4
+        }
+      }
+    },
+    {
+      "id": "w11",
+      "n": 11,
+      "sys": "120",
+      "pts": [
+        {
+          "x": 214,
+          "y": 49.25,
+          "z": 4
+        },
+        {
+          "x": 174,
+          "y": 49.25,
+          "z": 4
+        },
+        {
+          "x": 174,
+          "y": 76.75,
+          "z": 4
+        },
+        {
+          "x": 174,
+          "y": 76.75,
+          "z": 42
+        },
+        {
+          "x": 156,
+          "y": 76.75,
+          "z": 42
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "inverter",
+        "o": {
+          "x": 0,
+          "y": 3,
+          "z": 4
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "outlet1"
+      }
+    },
+    {
+      "id": "w12",
+      "n": 12,
+      "sys": "120",
+      "pts": [
+        {
+          "x": 231,
+          "y": 46.25,
+          "z": 4
+        },
+        {
+          "x": 231,
+          "y": 3.75,
+          "z": 4
+        },
+        {
+          "x": 231,
+          "y": 3.75,
+          "z": 42
+        },
+        {
+          "x": 210,
+          "y": 3.75,
+          "z": 42
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "inverter",
+        "o": {
+          "x": 17,
+          "y": 0,
+          "z": 4
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "outlet2"
+      }
+    }
+  ],
+  "pipes": [
+    {
+      "id": "p1",
+      "n": 1,
+      "sys": "cold",
+      "pts": [
+        {
+          "x": 178,
+          "y": 26.25,
+          "z": 2
+        },
+        {
+          "x": 173,
+          "y": 26.25,
+          "z": 2
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "fresh",
+        "o": {
+          "x": 0,
+          "y": 10,
+          "z": 2
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "pump"
+      }
+    },
+    {
+      "id": "p2",
+      "n": 2,
+      "sys": "cold",
+      "pts": [
+        {
+          "x": 173,
+          "y": 26.25,
+          "z": 2
+        },
+        {
+          "x": 173,
+          "y": 74.25,
+          "z": 2
+        },
+        {
+          "x": 138,
+          "y": 74.25,
+          "z": 2
+        },
+        {
+          "x": 138,
+          "y": 74.25,
+          "z": 32
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "pump"
+      },
+      "b": {
+        "t": "box",
+        "id": "sink",
+        "o": {
+          "x": 22,
+          "y": 19.5,
+          "z": 32
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "n": 3,
+      "sys": "cold",
+      "pts": [
+        {
+          "x": 173,
+          "y": 30.25,
+          "z": 2
+        },
+        {
+          "x": 173,
+          "y": 30.25,
+          "z": 36
+        },
+        {
+          "x": 165,
+          "y": 30.25,
+          "z": 36
+        }
+      ],
+      "a": {
+        "t": "pipe",
+        "id": "p2",
+        "p": {
+          "x": 173,
+          "y": 30.25,
+          "z": 2
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "shower",
+        "o": {
+          "x": 29,
+          "y": 26.5,
+          "z": 36
+        }
+      }
+    },
+    {
+      "id": "p4",
+      "n": 4,
+      "sys": "cold",
+      "pts": [
+        {
+          "x": 173,
+          "y": 56.25,
+          "z": 2
+        },
+        {
+          "x": 178,
+          "y": 56.25,
+          "z": 2
+        }
+      ],
+      "a": {
+        "t": "pipe",
+        "id": "p2",
+        "p": {
+          "x": 173,
+          "y": 56.25,
+          "z": 2
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "heater",
+        "o": {
+          "x": 0,
+          "y": 4,
+          "z": 2
+        }
+      }
+    },
+    {
+      "id": "p5",
+      "n": 1,
+      "sys": "hot",
+      "pts": [
+        {
+          "x": 178,
+          "y": 62.25,
+          "z": 12
+        },
+        {
+          "x": 171,
+          "y": 62.25,
+          "z": 12
+        },
+        {
+          "x": 171,
+          "y": 71.25,
+          "z": 12
+        },
+        {
+          "x": 141,
+          "y": 71.25,
+          "z": 12
+        },
+        {
+          "x": 141,
+          "y": 71.25,
+          "z": 32
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "heater",
+        "o": {
+          "x": 0,
+          "y": 10,
+          "z": 12
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "sink",
+        "o": {
+          "x": 25,
+          "y": 16.5,
+          "z": 32
+        }
+      }
+    },
+    {
+      "id": "p6",
+      "n": 2,
+      "sys": "hot",
+      "pts": [
+        {
+          "x": 171,
+          "y": 62.25,
+          "z": 12
+        },
+        {
+          "x": 171,
+          "y": 26.25,
+          "z": 12
+        },
+        {
+          "x": 171,
+          "y": 26.25,
+          "z": 36
+        },
+        {
+          "x": 165,
+          "y": 26.25,
+          "z": 36
+        }
+      ],
+      "a": {
+        "t": "pipe",
+        "id": "p5",
+        "p": {
+          "x": 171,
+          "y": 62.25,
+          "z": 12
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "shower",
+        "o": {
+          "x": 29,
+          "y": 22.5,
+          "z": 36
+        }
+      }
+    },
+    {
+      "id": "p7",
+      "n": 1,
+      "sys": "drain",
+      "pts": [
+        {
+          "x": 130,
+          "y": 64.25,
+          "z": 28
+        },
+        {
+          "x": 130,
+          "y": 64.25,
+          "z": -6
+        },
+        {
+          "x": 130,
+          "y": 52.25,
+          "z": -6
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "sink",
+        "o": {
+          "x": 14,
+          "y": 9.5,
+          "z": 28
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "gray",
+        "o": {
+          "x": 14,
+          "y": 24,
+          "z": 9
+        }
+      }
+    },
+    {
+      "id": "p8",
+      "n": 2,
+      "sys": "drain",
+      "pts": [
+        {
+          "x": 144,
+          "y": 28.25,
+          "z": 0
+        },
+        {
+          "x": 144,
+          "y": 28.25,
+          "z": -6
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "shower",
+        "o": {
+          "x": 8,
+          "y": 24.5,
+          "z": 0
+        }
+      },
+      "b": {
+        "t": "box",
+        "id": "gray",
+        "o": {
+          "x": 28,
+          "y": 0,
+          "z": 9
+        }
+      }
+    },
+    {
+      "id": "p9",
+      "n": 3,
+      "sys": "drain",
+      "pts": [
+        {
+          "x": 116,
+          "y": 46.25,
+          "z": -13
+        },
+        {
+          "x": 104,
+          "y": 46.25,
+          "z": -13
+        },
+        {
+          "x": 104,
+          "y": 46.25,
+          "z": -15
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "gray",
+        "o": {
+          "x": 0,
+          "y": 18,
+          "z": 2
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "out"
+      }
+    },
+    {
+      "id": "p10",
+      "n": 1,
+      "sys": "fill",
+      "pts": [
+        {
+          "x": 198,
+          "y": 1.25,
+          "z": 22
+        },
+        {
+          "x": 198,
+          "y": 20.25,
+          "z": 22
+        },
+        {
+          "x": 198,
+          "y": 20.25,
+          "z": 13
+        }
+      ],
+      "a": {
+        "t": "dev",
+        "id": "inlet"
+      },
+      "b": {
+        "t": "box",
+        "id": "fresh",
+        "o": {
+          "x": 20,
+          "y": 4,
+          "z": 13
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "n": 1,
+      "sys": "vent",
+      "pts": [
+        {
+          "x": 206,
+          "y": 20.25,
+          "z": 15
+        },
+        {
+          "x": 206,
+          "y": 20.25,
+          "z": 26
+        },
+        {
+          "x": 206,
+          "y": 1.25,
+          "z": 26
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "fresh",
+        "o": {
+          "x": 28,
+          "y": 4,
+          "z": 15
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "vent1"
+      }
+    },
+    {
+      "id": "p12",
+      "n": 2,
+      "sys": "vent",
+      "pts": [
+        {
+          "x": 148,
+          "y": 34.25,
+          "z": -4
+        },
+        {
+          "x": 148,
+          "y": 34.25,
+          "z": -2
+        },
+        {
+          "x": 158,
+          "y": 34.25,
+          "z": -2
+        }
+      ],
+      "a": {
+        "t": "box",
+        "id": "gray",
+        "o": {
+          "x": 32,
+          "y": 6,
+          "z": 11
+        }
+      },
+      "b": {
+        "t": "dev",
+        "id": "vent2"
+      }
+    }
+  ],
+  "devices": [
+    {
+      "id": "fuses",
+      "kind": "panel",
+      "n": 1,
+      "x": 172.5,
+      "y": 76.75,
+      "z": 44
+    },
+    {
+      "id": "light1",
+      "kind": "light",
+      "n": 1,
+      "x": 118,
+      "y": 40.25,
+      "z": 74.5,
+      "watts": 8
+    },
+    {
+      "id": "light2",
+      "kind": "light",
+      "n": 2,
+      "x": 172.5,
+      "y": 40.25,
+      "z": 74.5,
+      "watts": 8
+    },
+    {
+      "id": "light3",
+      "kind": "light",
+      "n": 3,
+      "x": 208,
+      "y": 40.25,
+      "z": 74.5,
+      "watts": 8
+    },
+    {
+      "id": "outlet1",
+      "kind": "outlet",
+      "n": 1,
+      "x": 156,
+      "y": 76.75,
+      "z": 42,
+      "watts": 600
+    },
+    {
+      "id": "outlet2",
+      "kind": "outlet",
+      "n": 2,
+      "x": 210,
+      "y": 3.75,
+      "z": 42,
+      "watts": 100
+    },
+    {
+      "id": "pump",
+      "kind": "pump",
+      "n": 1,
+      "x": 173,
+      "y": 26.25,
+      "z": 2,
+      "watts": 60,
+      "lbs": 5
+    },
+    {
+      "id": "inlet",
+      "kind": "inlet",
+      "n": 1,
+      "x": 198,
+      "y": 1.25,
+      "z": 22
+    },
+    {
+      "id": "out",
+      "kind": "drainout",
+      "n": 1,
+      "x": 104,
+      "y": 46.25,
+      "z": -15
+    },
+    {
+      "id": "vent1",
+      "kind": "inlet",
+      "n": 2,
+      "x": 206,
+      "y": 1.25,
+      "z": 26,
+      "label": "Vent"
+    },
+    {
+      "id": "vent2",
+      "kind": "drainout",
+      "n": 2,
+      "x": 158,
+      "y": 34.25,
+      "z": -2,
+      "label": "Vent"
+    },
+    {
+      "id": "people",
+      "kind": "load",
+      "n": 1,
+      "x": 68,
+      "y": 40.25,
+      "z": 12,
+      "label": "Two people",
+      "lbs": 330
+    },
+    {
+      "id": "things",
+      "kind": "load",
+      "n": 2,
+      "x": 170,
+      "y": 28.25,
+      "z": 20,
+      "label": "Clothes, food, tools",
+      "lbs": 260
+    }
+  ],
+  "load": {
+    "front": 3150,
+    "rear": 2450,
+    "gross": 9000,
+    "maxFront": 4200,
+    "maxRear": 5500,
+    "track": 67,
+    "axles": {
+      "a": "x",
+      "p": [
+        44,
+        194
+      ],
+      "z": -13.5
+    }
+  },
+  "stepData": {
+    "gimy50fdse1": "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"
+  }
+}
